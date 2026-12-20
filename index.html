@@ -542,7 +542,7 @@
     /* ===== GitHub-hosted copy =====
        This page talks to the Quotation Generator Apps Script web app by HTTPS POST (doPost in Code.gs).
        Paste the web app's /exec URL below. Inside Apps Script this block does nothing. */
-    window.QG_API_URL = 'PASTE_YOUR_EXEC_URL_HERE';
+    window.QG_API_URL = 'https://script.google.com/macros/s/AKfycbyi79fJCNOFVtO6iEeBgRDybO__-2jVyI0bT9ZqjRGfEthVDzqmgVRwUCbZuMqRF9ae/exec';
     (function () {
       if (typeof google !== 'undefined' && google.script && google.script.run) return;
       if (!window.QG_API_URL) return;   // plain file with no URL = local layout-test mode
